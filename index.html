@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KTN EHR | Katie Nguyen’s Portfolio</title>
+<meta name="description" content="Katie Nguyen’s EHR-style portfolio: a health science graduate and aspiring physician assistant.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🩺%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=League+Spartan:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bar:#8bb8dd;--bg:#d9e0ec;--panel:#8bb8dd;--panel2:#b3cadf;--deep:#2e75ad;--ink:#000;--navy:#0f1f5c;--arrow:#1b3358;--card:#fff;--on-deep:#fff;--grad:linear-gradient(90deg,#d2ffdc,#9ab8ff);
+--head:"Krona One","Arial Black",Arial,sans-serif;--body:"League Spartan","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media not all{:root:not([data-theme="light"]){--bar:#27496b;--bg:#161d2a;--panel:#2a4a6b;--panel2:#385a7e;--deep:#1d5d94;--ink:#f2f6fb;--navy:#0b1440;--arrow:#8bb8dd;--card:#222c3c;--on-deep:#fff;--grad:linear-gradient(90deg,#2d6a4f,#3d5a9e)}}
+html{color-scheme:light;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 var(--body);min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bar);z-index:10}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+@media not all{:focus-visible{outline-color:#fff}}
+.top{background:var(--bar);border-bottom:2px solid var(--ink);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.menu{display:flex;align-items:center;gap:22px;font:400 11px var(--head);padding:0 0 0 0;height:30px;overflow:hidden}
+.logo{background:var(--navy);color:#fff;padding:5px 26px 5px 12px;border-radius:0 16px 16px 0;font-size:12px}
+.menu span{white-space:nowrap}
+.nav{display:flex;gap:14px;padding:8px 14px 12px;overflow-x:auto}
+.nav button{display:flex;align-items:center;gap:8px;border:0;background:var(--panel2);border-radius:22px;padding:8px 18px;font:400 12px var(--head);white-space:nowrap;color:var(--ink)}
+.nav button[aria-current=page]{background:var(--deep);color:var(--on-deep)}
+.nav svg{width:24px;height:24px;flex:none}
+main{padding:20px 24px 48px;max-width:1240px}
+.crumb{font:400 22px var(--head);margin:6px 0 26px}
+.big{font:400 clamp(30px,6vw,56px)/1.1 var(--head);margin:0 0 18px}
+.lead{max-width:60ch;font-size:19px;margin:0 0 6px}
+.link{background:none;border:0;padding:0;text-decoration:underline;font-size:19px}
+.card{background:var(--card);border-radius:20px;padding:22px;width:min(100%,370px);margin:34px 0 0}
+.card .hd{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.card .hd svg{width:38px;height:38px;flex:none}
+.card h3{font:700 20px var(--body)}
+.card p{margin:0;font-size:15px}
+.pill{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:18px;background:var(--bar);padding:14px;font:700 17px var(--body);color:var(--ink);text-decoration:none}
+.pill.w{color:#fff}
+.pills{display:flex;gap:8px;flex-wrap:wrap}.pills a{flex:1 1 140px;font-size:14px;padding:12px 10px}
+/* lookup */
+.dlg{background:#fff;color:#000;border:1px solid #000;max-width:600px;margin:30px auto;padding:10px}
+.dlg h2{font:700 32px var(--body);margin:0 0 8px}
+.flt{background:#8bb8dd;padding:8px;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:8px;font:700 13px var(--body)}
+.flt input{width:100%;font:13px var(--body);border:1px solid #fff;padding:3px}
+.res{background:#8bb8dd;padding:0 8px 8px}.res .tab{display:inline-block;background:#fff;border-radius:12px 12px 0 0;font:700 11px var(--body);padding:4px 12px}
+.tbl{background:#fff;height:210px}
+.row{display:grid;grid-template-columns:2fr 1.5fr .6fr 1.5fr;padding:5px 6px;font-size:13px;width:100%;text-align:left;border:0;background:none}
+.row.h{pointer-events:none}.row.sel{background:var(--grad);font:700 15px var(--body);padding:10px 6px}
+.foot{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-top:8px;font-size:11px}
+.foot .pill{width:auto;border-radius:0;padding:10px 24px;color:#000}
+/* mail */
+.mail{background:#1c1c1e;color:#fff;border-radius:6px;max-width:590px;margin:24px auto;padding:16px 14px 20px;min-height:420px;font-family:var(--body)}
+.mail .bar{display:flex;justify-content:space-between}
+.mail .ic{width:32px;height:32px;border-radius:50%;border:0;background:#2c2c2e;color:#fff;display:grid;place-items:center;text-decoration:none}
+.mail h2{font:700 26px var(--body);margin:14px 0 10px}
+.mail label{display:flex;gap:10px;align-items:center;border-bottom:1px solid #333;padding:6px 0;font-size:12px;color:#999}
+.mail input,.mail textarea{flex:1;background:none;border:0;color:#fff;font:14px var(--body);outline:0}
+.mail textarea{width:100%;min-height:200px;margin-top:10px;resize:vertical;display:block}
+.mail input:focus-visible,.mail textarea:focus-visible{outline:2px solid #8bb8dd}
+/* help */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin:18px 0 30px}
+.step{background:var(--panel);border-radius:30px;padding:26px 16px;text-align:center;font-size:17px;display:grid;place-items:center;min-height:210px;position:relative}
+.step:not(:last-child)::after{content:"";position:absolute;right:-24px;top:50%;margin-top:-17px;border:17px solid transparent;border-left:18px solid var(--arrow);border-right:0}
+.guide{width:100%;border-collapse:collapse;max-width:1100px}
+.guide th,.guide td{padding:22px 20px;text-align:left;vertical-align:middle}
+.guide th{font:700 24px var(--body);width:230px}
+.guide tr:nth-child(odd){background:var(--deep);color:var(--on-deep)}.guide tr:nth-child(even){background:var(--panel)}
+.guide tr:nth-child(even){color:#000}
+@media not all{.guide tr:nth-child(even){color:#fff}}
+/* chart */
+.chart{display:grid;grid-template-columns:180px 1fr;min-height:calc(100vh - 100px)}
+.side{background:var(--panel);text-align:center;padding:14px 0}
+.av{width:104px;height:104px;border-radius:50%;background:#d57fa1;margin:0 auto 10px;position:relative;overflow:hidden}
+.av::before{content:"";position:absolute;left:34px;top:18px;width:36px;height:36px;border-radius:50%;background:#fbd0dd}
+.av::after{content:"";position:absolute;left:18px;top:58px;width:68px;height:60px;border-radius:50%;background:#fbd0dd}
+.side h2{font:400 21px var(--head);padding:0 8px 30px}
+.side button{display:block;width:100%;border:0;border-bottom:2px solid #e9f0f8;background:var(--panel2);padding:9px 4px;font-size:14px;color:#000}
+.side button[aria-current=page]{background:var(--deep);color:#fff}
+.pane{padding:14px 18px 40px;min-width:0}
+.title{background:var(--panel);border:2px solid var(--ink);padding:10px 16px;margin-bottom:22px;display:flex;gap:22px;align-items:baseline;flex-wrap:wrap}
+.title h2{font:400 clamp(22px,3.4vw,32px) var(--head)}
+.title p{margin:0;font-size:16px}
+.pane h3.sub{font:700 19px var(--body);margin:20px 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:10px}
+.tags span{background:var(--panel);color:#000;border-radius:22px;padding:6px 20px;font-size:18px}
+@media not all{.tags span{color:#fff}}
+.split{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;background:var(--panel);border-radius:2px;min-width:0}
+.list{border-right:2px solid var(--arrow)}
+.list h3{font:700 26px var(--body);padding:30px 22px;border-bottom:2px solid var(--arrow)}
+.list button{display:block;width:100%;text-align:left;border:0;border-bottom:2px solid var(--arrow);background:var(--panel2);padding:16px 22px;color:#000}.list button:last-child{border-bottom:0}
+.list button b{display:block;font:700 20px/1.2 var(--body)}.list button span{font-size:15px}
+.list button[aria-pressed=true]{background:var(--grad)}
+.list.cp button{background:var(--deep);color:#fff}.list.cp button[aria-pressed=true]{background:var(--grad);color:#000}
+.list.cp h3{display:none}.list.cp button span{font-size:12.5px;line-height:1.3;display:block;margin-top:2px}
+.det{padding:24px 28px;color:#000}
+@media not all{.det,.list button,.list.cp button[aria-pressed=true],.tags span{color:#fff}.list button[aria-pressed=true]{color:#000}}
+.det h4{font:700 12px var(--body);margin:0 0 20px;letter-spacing:.04em}
+.det h3{font:700 clamp(24px,3vw,32px) var(--body);margin-bottom:2px}
+.det .org{font-size:21px;margin:0}.det .kind{font-size:15px;margin:0 0 20px}
+.det h5{font:700 15px var(--body);margin:16px 0 4px}
+.det p{margin:0;font-size:15px;max-width:80ch}.det ul{margin:4px 0 0;padding-left:22px;font-size:15px}
+.det.cpd h3{font-size:clamp(26px,3.4vw,40px);margin-bottom:14px}.det.cpd p,.det.cpd li{font-size:19px}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;align-items:start;margin-top:14px}
+.dc{background:var(--panel);border-radius:36px;overflow:hidden;color:#000;padding:22px 0 0}
+@media not all{.dc{color:#fff}}
+.dc>*{padding-left:24px;padding-right:24px}
+.dc h3{font:700 clamp(24px,3vw,32px) var(--body)}.dc .t{font-weight:700;margin:4px 0 8px}.dc p{margin:0 0 18px;font-size:15px}
+.dr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px;font:700 15px var(--body);background:var(--panel2);color:#000}
+.dr:nth-of-type(even){background:var(--panel)}
+.dl{display:inline-flex;gap:6px;align-items:center;background:none;border:0;font-weight:400;color:inherit;padding:4px 6px}
+.dl svg{width:20px;height:20px}
+.dc .one{padding-bottom:26px}.dc .one .dl{background:var(--panel2);border-radius:20px;padding:10px 18px;color:#000}
+.note{font-size:14px;margin:14px 0 0;padding:10px 14px;background:var(--card);border-radius:12px;display:none}.note.on{display:block}
+.msg{display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(260px,1fr);gap:50px;align-items:start}
+.letter{background:var(--panel2);padding:20px 22px;color:#000}.letter h3{font:700 clamp(24px,3vw,32px) var(--body)}.letter p{margin:0 0 18px;font-size:16px}
+.letter .m{font-size:13px;line-height:1.3;margin-bottom:12px}
+.letter .pill{width:auto;margin-left:auto;font:400 12px var(--head);padding:12px 22px;text-decoration:none}
+.com{display:grid;gap:18px}.com h3{font:700 clamp(22px,2.6vw,32px) var(--body);background:var(--panel);border-radius:50px;padding:30px 36px;color:#000}
+.cm{display:flex;gap:22px;align-items:center;background:var(--panel);border-radius:50px;padding:18px 36px;color:#000;text-decoration:none}
+.cm svg{width:60px;height:60px;flex:none}.cm b{display:block;font:700 30px var(--body)}.cm small{font-size:19px;overflow-wrap:anywhere}
+@media not all{.letter,.com h3,.cm{color:#fff}.letter .pill{color:#000}}
+@media (max-width:860px){.chart{grid-template-columns:118px 1fr}.side .av{display:none}.side h2{font-size:13px;padding:6px 6px 18px}.side button{font-size:13px}.pane{padding:12px 12px 32px}
+
+.steps{grid-template-columns:1fr;gap:38px}.step:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-27px;margin:0 0 0 -17px;border:17px solid transparent;border-top:18px solid var(--arrow);border-bottom:0}.step{min-height:0}
+.split{grid-template-columns:minmax(150px,.8fr) 1.6fr}.list h3{padding:18px 12px;font-size:20px}.list button{padding:12px}.list button b{font-size:16px}.det{padding:18px 16px}.msg{grid-template-columns:1fr;gap:24px}.flt{grid-template-columns:1fr 1fr}
+.guide th,.guide td{display:block;width:auto}.guide th{padding-bottom:0}.menu{gap:14px}}
+@media (max-width:560px){.chart{grid-template-columns:1fr}.side{display:flex;flex-wrap:wrap}.side h2{display:none}.side button{width:auto;flex:1 1 auto;border:0;border-right:2px solid #e9f0f8;padding:10px 12px}.side button:last-child{border-right:0}.split{grid-template-columns:minmax(112px,.7fr) 1.3fr}.list h3{padding:14px 8px;font-size:16px}.list button{padding:10px 8px}.list button b{font-size:13px}.list button span,.list.cp button span{font-size:10.5px}.det{padding:14px 12px}.det h3,.det.cpd h3{font-size:19px}.det .org{font-size:14px}.det p,.det ul,.det.cpd p,.det.cpd li{font-size:13px}.pane{padding:10px 8px 28px}}
+@media (prefers-reduced-motion:no-preference){.pane,main{animation:in .25s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="menu"><span class="logo">KTN EHR</span><span>TASK</span><span>EDIT</span><span>VIEW</span><span>OPTIONS</span><span>HELP</span></div>
+ <nav class="nav" aria-label="Main">
+  <button data-go="home"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 1 12h3v9h6v-6h4v6h6v-9h3z"/></svg>HOME</button>
+  <button data-go="lookup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="14" height="18" rx="1"/><path d="M8 8h6M8 12h6M8 16h3"/><circle cx="17" cy="17" r="3" fill="var(--bar)"/></svg>PATIENT LOOKUP</button>
+  <button data-go="mail"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#000"/><rect x="5" y="8" width="14" height="9" rx="1" fill="#fff"/><path d="m5 9 7 5 7-5" stroke="#000" fill="none"/></svg>MAIL</button>
+  <button data-go="help"><svg viewBox="0 0 24 24"><text x="5" y="21" font-size="24" font-weight="700" fill="currentColor">?</text></svg>HELP</button>
+ </nav>
+</header>
+<div id="app"></div>
+<script>
+var EMAIL="Katieen3589@gmail.com",PHONE="470-272-0709";
+var IC={
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>',
+ globe:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#000"/><g fill="none" stroke="#fff"><circle cx="12" cy="12" r="7"/><ellipse cx="12" cy="12" rx="3" ry="7"/><path d="M5 12h14"/></g></svg>',
+ phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.500 3.500L14 13l3 1v2a2 2 0 0 1-2 2A9 9 0 0 1 6 9a2 2 0 0 1 2-2z"/></svg>',
+ mailo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><rect x="6" y="8" width="12" height="8"/><path d="m6 8 6 5 6-5"/></svg>',
+ link:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>',
+ dl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>'
+};
+var ENC=[
+ {t:"EKG Technician",y:"2024 – Present",o:"Emory Healthcare – November 2024 – Present",k:"Clinical Experience",
+  ov:"Not only has my clinical knowledge of conditions, medicine and diseases expanded, but my experience in cardiac diagnostics has given me a deeper understanding of cardiovascular testing and the role diagnostic procedures play in patient care. Working in a hospital setting has allowed me to interact with patients from different backgrounds within varying departments while collaborating with healthcare professionals to support clinical assessments.",
+  re:"This position has strengthened my confidence in clinical environments and expanded my interest in the diagnostic-to-decision-making side of medicine. It has also taught me the importance of consistent communication, adaptability, and fostering a sense of trust and comfort for the patient.",
+  sk:["Cardiac Diagnostics","Patient Communication","Multidisciplinary Collaboration and Communication","Clinical Documentation"]},
+ {t:"Research Intern",y:"2024 – 2025",o:"Kennesaw State University – May 2024 – May 2025",k:"Research",
+  ov:"My undergraduate research experience introduced me to the processes involved in supporting an academic research project. Working alongside faculty members and students, I contributed to research examining forensic examination practices, including data entry, organization, and collaborative planning.",
+  re:"This experience helped me recognize that my interests extend beyond direct patient care. I particularly enjoyed the organizational and developmental aspects of research, including coordinating tasks, managing information, and contributing to a shared project goal. It encouraged me to explore opportunities in research, project coordination and program development.",
+  sk:["Research Coordination","Data Management","Critical Thinking","Outreach and Coordination","Information Gathering"]},
+ {t:"Medical Assistant 2",y:"2022 – 2023",o:"Children’s Healthcare of Atlanta – November 2022 – November 2023",k:"Clinical Experience",
+  ov:"Working in pediatric healthcare offered me a unique perspective on the importance of compassion, patience and adaptability in medicine. Beyond assisting with clinical procedures, patient preparation, documentation and coordinating daily patient care activities, I had the opportunity to interact with children and families during moments of unfamiliarity, confusion, and fear. This environment helped me recognize that quality healthcare is not defined solely by the treatment provided, but also by how patients and their families are supported throughout the experience.",
+  re:"One of the most meaningful lessons I took from this experience was that even the smallest interactions can influence a patient’s experience. A reassuring conversation, a patient explanation, or simply creating a welcoming environment can make a difference in how a child approaches their care. This role deepened my appreciation for the emotional and interpersonal aspects of medicine. It reinforced my belief that becoming a compassionate healthcare professional requires more than clinical knowledge. It requires empathy, attentiveness, patience and the ability to connect with people as individuals, even the children.",
+  sk:["Pediatric Care","Family Centered Care","Clinical Teamwork","Multitasking in an Intensive Environment","Empathetic Communication"]},
+ {t:"Nurse Assistant / Extender",y:"2021 – 2022",o:"Children’s Medical Group – August 2021 – November 2022",k:"Clinical Experience",
+  ov:"This position marked the beginning of my professional experience in healthcare. I assisted with pediatric intake, hearing and vision screenings, examination room preparation, and other clinical support responsibilities.",
+  re:"My early experiences in pediatric care helped establish a foundation in patient interaction and clinical teamwork. They introduced me to the daily responsibilities of healthcare professionals and helped shape my interest in pursuing further opportunities in medicine.",
+  sk:["Patient Interaction","Pediatric Screening","Clinical Support"]}
+];
+var CARE=[
+ {t:"Clinical Development",s:"Clinical exposure, shadowing, and mentorship",st:"Ongoing",
+  g:"Broaden my understanding of medicine through clinical exposure, mentorship, and opportunities to learn from healthcare professionals across different specialties.",
+  i:["Pursue Physician Assistant shadowing and pre-PA internship opportunities","Explore different medical specialties and clinical environments","Continue strengthening clinical knowledge and patient communication","Seek mentorship from experienced medical professionals"]},
+ {t:"Research & Exploration",s:"Research opportunities and evidence-based learning",st:"Exploring",
+  g:"Expand my exposure to research and evidence-based practices while exploring how research contributes to improvements in healthcare and society.",
+  i:["Seek opportunities to participate in clinical or academic research","Develop stronger skills in research coordination and data interpretation","Explore research topics related to medicine, healthcare systems, and community needs","Collaborate on projects that encourage critical thinking and innovation"]},
+ {t:"Program & Project Development",s:"Program and event planning, community initiatives, and coordination",st:"Exploring",
+  g:"Explore my interest in learning, planning, organizing, and developing impactful programs, events, and initiatives that bring people together and address community or organizational needs. I enjoy the creative and logistical processes involved in transforming ideas into experiences and hope to apply these interests to projects that encourage collaboration, community engagement, and organizational growth.",
+  i:["Pursue opportunities involving event planning, project coordination, and program development","Gain experience in developing, implementing, and evaluating programs","Strengthen skills in logistics, organization, creative planning, and collaboration"]},
+ {t:"Personal & Leadership Development",s:"Mentorship, leadership, adaptability, and continued learning",st:"Objective",
+  g:"Seek opportunities to develop leadership skills, take initiative, and grow personally and professionally through impactful experiences. I am particularly interested in roles that encourage collaboration, problem solving, and the opportunity to contribute to a shared goal.",
+  i:["Pursue leadership opportunities within healthcare, community organizations, and professional initiatives","Take on responsibilities involving project planning, event coordination, and program development","Seek mentorship and learn from experienced leaders across different professional skills"]}
+];
+var CERTS=["AHA BLS Certification","Blood Borne Pathogens Certification","Infection Control & Prevention Training","Patient/Resident Safety Basics Training","Workplace Safety Training","HIPAA Compliance Training","Social and Behavioral Responsible Conduct of Research Course"];
+var TABS=[["summary","Patient Summary"],["encounters","Encounters"],["documents","Documents"],["careplan","Care Plan"],["messages","Messages"]];
+var app=document.getElementById("app"),encI=0,careI=0,sel=true;
+function li(a){return a.map(function(x){return"<li>"+x+"</li>"}).join("")}
+function chart(tab,pane){
+ return '<div class="chart"><aside class="side"><div class="av" role="img" aria-label="Profile placeholder"></div><h2>KATIE T. NGUYEN</h2>'+
+ TABS.map(function(t){return'<button data-go="'+t[0]+'"'+(t[0]===tab?' aria-current="page"':'')+'>'+t[1]+'</button>'}).join("")+'</aside><section class="pane">'+pane+'</section></div>'}
+function title(h,p){return'<div class="title"><h2>'+h+'</h2>'+(p?'<p>'+p+'</p>':'')+'</div>'}
+var V={
+home:function(){return'<main><div class="crumb">Main Workspace / Home</div><h1 class="big">WELCOME TO<br>KTN EHR</h1><p class="lead">My EHR-inspired centralized workspace for professional records and accomplishments</p><button class="link" data-go="lookup">Open Patient Lookup to get started</button>'+
+ '<div class="card"><div class="hd">'+IC.search+'<div><h3>Patient Lookup</h3><p>Search the patient registry</p></div></div><button class="pill w" data-go="lookup">Open Patient Lookup</button></div>'+
+ '<div class="card"><div class="hd">'+IC.globe+'<div><h3>Contact Information</h3><p>Send me a message</p></div></div><div class="pills"><a class="pill" href="tel:+14702720709">'+PHONE+'</a><a class="pill" href="mailto:'+EMAIL+'">'+EMAIL+'</a></div></div></main>'},
+lookup:function(){return'<main><div class="dlg"><h2>Patient Lookup</h2><div class="flt"><div>Name<input aria-label="Name" value="Katie Trucmai Nguyen" readonly></div><div>MRN<input aria-label="MRN" readonly></div><div>Sex (legal)<input aria-label="Sex" readonly></div><div>DOB<input aria-label="DOB" readonly></div><div>Phone #<input aria-label="Phone" readonly></div></div>'+
+ '<div class="res"><span class="tab">Results</span><div class="tbl"><div class="row h"><span>Patient Name</span><span>Date of Birth</span><span>Sex</span><span>Phone</span></div><button class="row'+(sel?' sel':'')+'" id="pt" aria-pressed="'+sel+'"><span>Nguyen, Katie</span><span>07/05/2002</span><span>F</span><span>'+PHONE+'</span></button></div></div>'+
+ '<div class="foot"><span>Every chart tells a story. Select the patient, then click “Accept” to explore mine.</span><button class="pill" data-go="summary">✔ Accept</button><button class="pill" data-go="home">✖ Cancel</button></div></div></main>'},
+mail:function(){return'<main><form class="mail" onsubmit="return false"><div class="bar"><button type="button" class="ic" data-go="home" aria-label="Close">✕</button><a class="ic" id="send" href="#mail" aria-label="Send message">↑</a></div><h2>New Message</h2>'+
+ '<label>To:<input id="to" value="'+EMAIL+'"></label><label>Cc:<input></label><label>Bcc:<input></label><label>From:<span style="color:#fff">Hide My Email</span></label><label>Subject:<input id="sub"></label><textarea id="bod" aria-label="Message"></textarea></form></main>'},
+help:function(){var s=["From the Home screen, select Patient Lookup on the home page or in the main navigation bar","In Patient Lookup, the patient, Katie Nguyen (me), is already in the directory","Open the patient chart to explore my professional background","Navigate through the chart tabs to learn about my experiences, skills and long-term goals","Visit Messages to connect with me!"];
+ var g=[["Patient Summary","A quick introduction to who I am, my background, and my professional interests"],["Encounters","A closer look at my education, professional experiences, reflections, and involvement"],["Documents","My professional training, credentials, technical skills and competencies"],["Care Plan","My professional goals, future aspirations, and planned steps toward growth"],["Messages","Ways to contact me"]];
+ return'<main><div class="crumb">Help &amp; Support Center</div><h1 class="big">WELCOME TO<br>KTN EHR</h1><p class="lead">Your guide to navigating the KTN Electronic Health Record experience. This isn’t your typical professional portfolio! Inspired by well-known EHR systems, KTN EHR turns my education, professional experience, and career aspirations into an interactive patient chart, with me as the patient.</p>'+
+ '<h2 style="font:700 24px var(--body);margin:34px 0 0">Getting Started</h2><div class="steps">'+s.map(function(x){return'<div class="step">'+x+'</div>'}).join("")+'</div><h2 class="big" style="font-size:clamp(24px,4vw,40px)">CHART NAVIGATION GUIDE</h2><table class="guide">'+g.map(function(r){return'<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join("")+'</table></main>'},
+summary:function(){return chart("summary",title("Patient Summary – Profile")+'<p><b>Patient Name:</b> Katie Trucmai Nguyen<br><b>Professional Focus:</b> Patient-Centered Care, Healthcare Innovation, Interdisciplinary Healthcare, Healthcare Systems</p>'+
+ '<p style="max-width:80ch;margin-top:26px">I am an Integrated Health Science graduate from Kennesaw State University with a strong foundation in clinical medicine, patient-centered care, and healthcare research. My professional experiences in the medical field have allowed me to develop clinical competencies while learning the complexities of patient care.</p>'+
+ '<p style="max-width:80ch;margin-top:20px">As an aspiring Physician Assistant, I am excited to broaden my exposure to different medical specialties, strengthen my clinical knowledge, and learn from experienced healthcare professionals. Beyond direct patient care, I am interested in exploring opportunities in research, program development, and project management. I enjoy the creative and organizational aspects of planning, developing initiatives, and bringing ideas to life. I hope to apply these interests to meaningful projects and programs that promote community engagement, professional development, and positive experiences for others.</p>'+
+ '<p style="max-width:80ch;margin-top:20px">I am committed to continuous learning, professional growth, and pursuing opportunities that allow me to make meaningful contributions to healthcare.</p>'+
+ '<h3 class="sub" style="margin-top:34px">Educational Background</h3><p>Kennesaw State University<br>Bachelor of Science in Integrated Health Science<br>Graduated May 2026</p><p style="max-width:80ch;margin-top:10px">My interdisciplinary education has taught me the connections between clinical care, public health, healthcare systems and research. It strengthened my interest in understanding healthcare beyond direct patient care, including how organizations, programs and innovative solutions influence health outcomes.</p>'+
+ '<h3 class="sub">Professional Background</h3><p style="max-width:80ch">My healthcare experience began in family medicine and pediatric ambulatory care and has expanded to hospital-based services, cardiac diagnostics and research. Working in multiple healthcare environments has allowed me to observe the responsibilities of various healthcare professionals, develop patient communication skills and learn the importance of coordinated, team-based care.</p>'+
+ '<h3 class="sub">Areas of Interest</h3><div class="tags">'+["Clinical Medicine","Pediatric Healthcare","Medical Research","Program Development","Patient Centered Care","Community Engagement","Organizational Planning","Project Coordination","Healthcare Systems Improvement"].map(function(x){return"<span>"+x+"</span>"}).join("")+'</div>')},
+encounters:function(){var e=ENC[encI];return chart("encounters",'<p style="margin:0 0 14px">A closer look at my education, professional experiences, reflections, and involvement</p><div class="split"><div class="list"><h3>Encounter List</h3>'+
+ ENC.map(function(x,i){return'<button data-enc="'+i+'" aria-pressed="'+(i===encI)+'"><b>'+x.t+'</b><span>'+x.y+'</span></button>'}).join("")+'</div><div class="det"><h4>ENCOUNTER DETAILS</h4><h3>'+e.t+'</h3>'+(e.o?'<p class="org">'+e.o+'</p>':'')+'<p class="kind">'+e.k+'</p><h5>Encounter Overview:</h5><p>'+e.ov+'</p><h5>Professional Reflection:</h5><p>'+e.re+'</p><h5>Skills Developed:</h5><ul>'+li(e.sk)+'</ul></div></div>')},
+documents:function(){return chart("documents",title("Documents")+'<p style="margin:0 0 14px">Access and view supporting professional documentation</p><div class="docs">'+
+ '<div class="dc"><h3>Professional Resume</h3><div class="t">PDF Document</div><p>A comprehensive overview of my academic background, professional experience, clinical competencies, research involvement and extracurricular activities</p><div class="one"><button class="dl" data-doc="Professional Resume">'+IC.dl+'Download</button></div></div>'+
+ '<div class="dc"><h3>Professional Development</h3><div class="t">PDF Document</div><p>Relevant training certifications, completed workshops, and professional development records that demonstrate continued learning</p>'+
+ CERTS.map(function(c){return'<div class="dr"><span>'+c+'</span><button class="dl" data-doc="'+c+'">'+IC.dl+'Download</button></div>'}).join("")+'</div></div><p class="note" id="note" role="status"></p>')},
+careplan:function(){var c=CARE[careI];return chart("careplan",title("Interdisciplinary Plan of Care")+'<p style="margin:0 0 14px">My professional goals, future aspirations, and planned steps toward growth</p><div class="split"><div class="list cp">'+
+ CARE.map(function(x,i){return'<button data-care="'+i+'" aria-pressed="'+(i===careI)+'"><b>'+x.t+'</b><span>'+x.s+'<br>'+x.st+'</span></button>'}).join("")+'</div><div class="det cpd"><h3>'+c.t+'</h3><p>'+c.g+'</p><p style="margin-top:20px">Planned Interventions:</p><ul>'+li(c.i)+'</ul></div></div>')},
+messages:function(){return chart("messages",title("Messages")+'<div class="msg"><div class="letter"><h3>Welcome to My Message Center</h3><p class="m">From: Katie Nguyen<br>To: Portfolio Visitor</p><p>Hello,</p><p>Thank you for taking the time to explore my portfolio! Through this EHR-inspired experience, I had an opportunity to create something that reflects both my healthcare background and creative side. I hope you’ve gained a better understanding of my background, interests and aspirations.</p><p>Feel free to reach out! I’m always open to connecting with individuals who share an interest in healthcare, research, professional development, and creative development.</p><p>Thank you for visiting!</p><p>From,<br>Katie Nguyen</p><button class="pill" data-scroll="com">↪ REPLY TO KATIE</button></div>'+
+ '<div class="com" id="com" style="scroll-margin-top:120px"><h3>Communication Methods:</h3><a class="cm" href="mailto:'+EMAIL+'">'+IC.mailo+'<span><b>Email</b><small>'+EMAIL+'</small></span></a><a class="cm" href="tel:+14702720709">'+IC.phone+'<span><b>Phone</b><small>'+PHONE+'</small></span></a><a class="cm" href="https://www.linkedin.com/in/katie-nguyen070824" target="_blank" rel="noopener">'+IC.link+'<span><b>LinkedIn</b><small>linkedin.com/in/katie-nguyen070824</small></span></a></div></div>')}
+};
+function route(){
+ var h=(location.hash||"#home").slice(1);if(!V[h])h="home";
+ app.innerHTML=V[h]();
+ document.querySelectorAll(".nav button").forEach(function(b){var g=b.dataset.go,on=g===h||(g==="lookup"&&TABS.some(function(t){return t[0]===h}));on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
+ window.scrollTo(0,0);
+ if(h==="mail"){var f=function(){document.getElementById("send").href="mailto:"+encodeURIComponent(document.getElementById("to").value).replace(/%40/g,"@")+"?subject="+encodeURIComponent(document.getElementById("sub").value)+"&body="+encodeURIComponent(document.getElementById("bod").value)};
+  ["to","sub","bod"].forEach(function(i){document.getElementById(i).addEventListener("input",f)});f()}
+}
+document.addEventListener("click",function(e){
+ var t=e.target.closest("[data-go],[data-enc],[data-care],[data-doc],[data-scroll],#pt");if(!t)return;
+ if(t.id==="pt"){sel=true;route();var b=document.getElementById("pt");if(b)b.focus();return}
+ if(t.dataset.scroll){document.getElementById(t.dataset.scroll).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});return}
+ if(t.dataset.go){e.preventDefault();var g=t.dataset.go;if(location.hash==="#"+g)route();else location.hash=g;return}
+ if(t.dataset.enc){encI=+t.dataset.enc;route();return}
+ if(t.dataset.care){careI=+t.dataset.care;route();return}
+ if(t.dataset.doc){var n=document.getElementById("note");if(DOCFILES[t.dataset.doc]){var a=document.createElement("a");a.href=DOCFILES[t.dataset.doc];a.download="";document.body.appendChild(a);a.click();a.remove();return}n.textContent=t.dataset.doc+" isn’t available to download yet. Please email me and I’ll send it over.";n.classList.add("on")}
+});
+var DOCFILES={"Professional Resume":"Katie-Nguyen-Resume.pdf","Blood Borne Pathogens Certification":"HealthStream-Bloodborne-Pathogens-Katie-Nguyen.pdf","Infection Control & Prevention Training":"HealthStream-Infection-Control-Katie-Nguyen.pdf","Patient/Resident Safety Basics Training":"HealthStream-Patient-Safety-Basics-Katie-Nguyen.pdf","Workplace Safety Training":"HealthStream-Workplace-Safety-Basics-Katie-Nguyen.pdf","HIPAA Compliance Training":"CITI-HIPAA-Compliance-Katie-Nguyen.pdf","Social and Behavioral Responsible Conduct of Research Course":"CITI-Responsible-Conduct-of-Research-Katie-Nguyen.pdf"};
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
